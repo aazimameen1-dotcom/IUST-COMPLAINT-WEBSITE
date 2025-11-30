@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1266f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d47a1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background shapes -->
+  <circle cx="400" cy="100" r="60" fill="#e3f2fd" opacity="0.5"/>
+  <circle cx="80" cy="300" r="40" fill="#e3f2fd" opacity="0.5"/>
+  
+  <!-- Document/Clipboard -->
+  <rect x="150" y="80" width="200" height="260" rx="10" fill="white" stroke="#1266f1" stroke-width="2"/>
+  <rect x="170" y="60" width="160" height="40" rx="5" fill="url(#grad1)"/>
+  <circle cx="250" cy="80" r="15" fill="white"/>
+  <path d="M245 80 L250 85 L260 75" stroke="#1266f1" stroke-width="2" fill="none"/>
+  
+  <!-- Lines on document -->
+  <rect x="175" y="120" width="150" height="8" rx="4" fill="#e0e0e0"/>
+  <rect x="175" y="145" width="120" height="8" rx="4" fill="#e0e0e0"/>
+  <rect x="175" y="170" width="140" height="8" rx="4" fill="#e0e0e0"/>
+  <rect x="175" y="195" width="100" height="8" rx="4" fill="#e0e0e0"/>
+  
+  <!-- Checkboxes -->
+  <rect x="175" y="230" width="20" height="20" rx="3" fill="#4caf50"/>
+  <path d="M180 240 L185 245 L193 235" stroke="white" stroke-width="2" fill="none"/>
+  <rect x="205" y="233" width="80" height="8" rx="4" fill="#e0e0e0"/>
+  
+  <rect x="175" y="260" width="20" height="20" rx="3" fill="#4caf50"/>
+  <path d="M180 270 L185 275 L193 265" stroke="white" stroke-width="2" fill="none"/>
+  <rect x="205" y="263" width="100" height="8" rx="4" fill="#e0e0e0"/>
+  
+  <rect x="175" y="290" width="20" height="20" rx="3" fill="#ff9800"/>
+  <rect x="205" y="293" width="70" height="8" rx="4" fill="#e0e0e0"/>
+  
+  <!-- Person icon -->
+  <circle cx="420" cy="200" r="50" fill="#e3f2fd"/>
+  <circle cx="420" cy="185" r="20" fill="url(#grad1)"/>
+  <path d="M390 240 Q420 220 450 240" fill="url(#grad1)"/>
+  
+  <!-- Speech bubble -->
+  <path d="M350 150 L380 150 L380 180 L360 180 L350 195 L355 180 L350 180 Z" fill="url(#grad1)"/>
+  <rect x="355" y="158" width="20" height="4" rx="2" fill="white"/>
+  <rect x="355" y="168" width="15" height="4" rx="2" fill="white"/>
+  
+  <!-- Arrow -->
+  <path d="M100 200 L130 200 L130 190 L150 205 L130 220 L130 210 L100 210 Z" fill="url(#grad1)"/>
+  
+  <!-- Small icons -->
+  <circle cx="80" cy="150" r="25" fill="#e8f5e9"/>
+  <path d="M70 150 L78 158 L92 142" stroke="#4caf50" stroke-width="3" fill="none"/>
+  
+  <circle cx="420" cy="320" r="25" fill="#fff3e0"/>
+  <text x="420" y="328" text-anchor="middle" fill="#ff9800" font-size="24" font-weight="bold">!</text>
+</svg>
